@@ -132,7 +132,7 @@ python imagenet.py -net imagenet_resnet18 -weights compressed_weights/ht2_resnet
 
 ## Information
 
-In the first version of this work, the hierarchical Tucker-2 decomposiiton (only the deocmposition code) was implemented in Matlab and used in Python using the [Matlab Engine for Python](https://www.mathworks.com/help/matlab/matlab-engine-for-python.html). The current version of the code is implemented is fully implemented in Python. Hence, the results can be slightly different than in the paper (numerical errors etc.).
+In the first version of this work, the hierarchical Tucker-2 decompositton (only the decomposition code) was implemented in Matlab and used in Python using the [Matlab Engine for Python](https://www.mathworks.com/help/matlab/matlab-engine-for-python.html). The current version of the code is implemented is fully implemented in Python. Hence, the results can be slightly different than in the paper (numerical errors etc.).
 
 ## Citation
 If you find this code useful for your research, please cite our paper:
